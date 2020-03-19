@@ -9,4 +9,5 @@ How to use (default controls):
 * s - backward
 * a - rotate left
 * d - rotate right
+
 In order to change controls, parameters ('forward', 'back', 'right', 'left') defined in 'ANRO_lab1.launch' must be modified.

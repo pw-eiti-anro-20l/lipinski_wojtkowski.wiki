@@ -1,2 +1,2 @@
-[Laboratorium ANRO](ANRO_20L)
+[Laboratorium ANRO](Home)
 * [1](ANROLAB_1)

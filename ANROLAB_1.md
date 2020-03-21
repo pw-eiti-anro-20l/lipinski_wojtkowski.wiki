@@ -12,5 +12,5 @@ How to use (default controls):
 
 In order to change controls, parameters (`forward`, `back`, `right`, `left`) defined in `ANRO_lab1.launch` must be modified.
 
-# Communication in the program
+### Communication in the program
 [[images/ANRO_LAB1_scheme.png]]

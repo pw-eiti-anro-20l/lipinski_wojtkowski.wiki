@@ -15,5 +15,8 @@ config << " pos: \"" << frame.p.x() << " " << frame.p.y() << " " << frame.p.z() 
 ### Robot's models
 
 ### Launching the program
+In order to launch the program two files must be used:
+1. `rviz.launch` starts the configured Rviz program (**1st** terminal).
+2. `display.launch` starts the `robot_state_publisher` and `joint_state_publisher` allowing the robot's model to be shown in Rviz. It also lets the user to manipulate the joint's of the model (**2nd** terminal).
 
 ### Tests

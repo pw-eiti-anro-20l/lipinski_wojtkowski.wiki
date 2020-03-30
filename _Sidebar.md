@@ -1,3 +1,3 @@
-[Laboratorium ANRO](Home)
-* [1](<1. Laboratorium>)
-* [2](<2. Laboratorium>)
+[ANRO Laboratury](Home)
+* [1](<1st Laboratory>)
+* [2](<2nd Laboratory>)

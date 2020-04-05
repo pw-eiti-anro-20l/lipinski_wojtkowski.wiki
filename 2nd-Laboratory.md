@@ -4,8 +4,7 @@ Solution to the task is palced in the `LAB_2` folder. It is composed of:
 * Files launching Rviz and publishing the robot's model (`launch` catalogue)
 ### Launching the program
 In order to launch the program two files must be used:
-1. `rviz.launch` starts the configured Rviz program (**1st** terminal).
-2. `display.launch` starts the `robot_state_publisher` and `joint_state_publisher` allowing the robot's model to be shown in Rviz. It also lets the user to manipulate the joint's of the model (**2nd** terminal).
+2. `display.launch` starts Rviz, `robot_state_publisher` and `joint_state_publisher` allowing the robot's model to be shown in Rviz. It also lets the user to manipulate the joint's of the model (**1st** terminal).
 3. `config.launch` can be used to set up the configuration of the robot. Available arguments (with default values):
    * `a1:=1`
    * `a2:=1`
@@ -13,16 +12,24 @@ In order to launch the program two files must be used:
    * `theta2:=0`
    * `alpha1:=3.1415`
    * `d3:=0`
-   These arguments are parameters of this robot:**TODO: DH params table**
+
+   These arguments are parameters of this robot:
+
+|     |a<sub>i-1</sub>|α<sub>i-1</sub>|d<sub>i</sub>|θ<sub>i</sub>|
+|:---:|:-------------:|:-------------:|:-----------:|:-----------:|
+|  1  |       0       |       0       |      0      |θ<sub>1</sub>|
+|  2  | a<sub>1</sub> |       0       |      0      |θ<sub>2</sub>|
+|  3  | a<sub>2</sub> | α<sub>2</sub> |d<sub>3</sub>|      0      |
+
+### Communication structure
+[[images/ANRO_LAB2_scheme.png]]
 
 ### DH to XYZ+RPY conversion
 The program uses `KDL` library and it's core is based on
 ```c
 KDL::Frame::DH(double a, double alpha, double d, double theta)
 ``` 
-The easiest way to use it is via `config.launch` file. Otherwise the user must pass 6 arguments (the ones above, just in a format `-a1=1`).
+To set the configuration parameters you have to use `config.launch` with parameters listed above.
 ### Robot's models
-
-
-
+[[images/ANRO_LAB2_robot.png]]
 ### Tests

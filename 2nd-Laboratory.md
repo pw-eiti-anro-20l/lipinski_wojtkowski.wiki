@@ -30,6 +30,17 @@ The program uses `KDL` library and it's core is based on
 KDL::Frame::DH(double a, double alpha, double d, double theta)
 ``` 
 To set the configuration parameters you have to use `config.launch` with parameters listed above.
-### Robot's models
+### Robot's model
+Joints 1 and 2 are continuous, joint 3 is prismatic with movement range from `-d3` to `d3`.
 [[images/ANRO_LAB2_robot.png]]
 ### Tests
+|a<sub>1</sub>|a<sub>2</sub>|d<sub>3</sub>|α<sub>2</sub>|θ<sub>1</sub>|θ<sub>2</sub>|
+|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
+|      2      |     0.5     |      1      |    0.785    |      0      |    0.785    |
+
+[[images/ANRO_LAB2_robot_pic1.png|width=750px]]
+|a<sub>1</sub>|a<sub>2</sub>|d<sub>3</sub>|α<sub>2</sub>|θ<sub>1</sub>|θ<sub>2</sub>|
+|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
+|      1      |      1      |      0      |   3.1415    |      0      |      0      |
+
+[[images/ANRO_LAB2_robot_pic2.png|width=750px]]

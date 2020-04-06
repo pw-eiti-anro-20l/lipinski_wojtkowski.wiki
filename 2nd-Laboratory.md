@@ -1,4 +1,4 @@
-Solution to the task is palced in the `LAB_2` folder. It is composed of:
+Solution to the task is palced in the `LAB_2` package. It is composed of:
 * A program creating 'config.yaml' file from given DH prameters.  (`src` catalogue)
 * Robot's model with fixed or moving joints (`urdf` catalogue), which are parametrized with a configuration file (`config` catalogue)
 * Files launching Rviz and publishing the robot's model (`launch` catalogue)

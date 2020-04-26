@@ -18,7 +18,9 @@ It's core is the `SubscribePublish` class, which receives data (`JointState` mes
 
 [[images/ANRO_LAB3_scheme.png|width=750px]]
 </div>
+
 ### Example
+
 <div markdown="1" align="center">
 
 |a<sub>1</sub>|a<sub>2</sub>|d<sub>3</sub>|α<sub>2</sub>|θ<sub>1</sub>|θ<sub>2</sub>|

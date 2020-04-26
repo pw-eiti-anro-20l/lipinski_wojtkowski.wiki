@@ -7,7 +7,7 @@ Solution is placed in the `lab_3` folder. It consists of:
 
 To set the desired robot configuration you have to use `config.launch` file with arguments `a1`, `a2`, `d3`, `alpha2`, `theta1`, `theta2`.
 
-To start the program you have to use 'FILENAME` file. It starts both programs: the one with KDL and the one without it and Rviz.
+To start the program you have to use `subscriber_test.launch` file. It starts both programs: the one with KDL and the one without it and Rviz.
 
 ### Program using no KDL
 

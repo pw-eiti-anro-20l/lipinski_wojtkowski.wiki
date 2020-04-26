@@ -1,7 +1,7 @@
 Solution is placed in the `lab_3` folder. 
 ### Launch
 
-To set the desired robot configuration you have to use `config.launch` file with arguments `a1`, `a2`, `d3`, `alpha2`, `theta1`, `theta2`.
+To set the desired robot configuration you have to use `config.launch` file with optional arguments `a1`, `a2`, `d3`, `alpha2`, `theta1`, `theta2`. Default values are the same as in 2. Laboratory.
 
 To start the program you have to use `subscriber_test.launch` file. It starts both programs: the one with KDL and the one without it and Rviz.
 

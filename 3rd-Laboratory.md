@@ -11,7 +11,7 @@ To start the program you have to use 'FILENAME` file. It starts both programs: t
 
 ### Program using no KDL
 
-Core of the non-kdl solution is nonkdl.py file which takes dh parameters from parameter server (using djoint class from dhjoint.py to store data) , then receives JointState messages from joint_state_publisher, updates dh parameters with position changes and calculates transformation matrix, which it converts to quaternion via quaternion_from_matrix function from transformations library. Then, using PoseStamped message it publishes it along with position as PoseStamped# topic where # means number of the joint. The program then repeats the procedure, calculating location for every joint using matrix multiplication (product of previous transformation matrix and transformation matrix for next joint). 
+Core of the non-kdl solution is `nonkdl.py`  file which takes dh parameters from parameter server (using djoint class from `dhjoint.py` to store data) , then receives `JointState` messages from `joint_state_publisher`, updates dh parameters with position changes and calculates transformation matrix, which it converts to quaternion via `quaternion_from_matrix` function from `transformations` library. Then, using `PoseStamped` message it publishes it along with position as `/PoseStamped#` topic where # means number of the joint. The program then repeats the procedure, calculating location for every joint using matrix multiplication (product of previous transformation matrix and transformation matrix for next joint). 
 
 ### Program using KDL
 

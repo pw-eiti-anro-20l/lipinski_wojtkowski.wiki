@@ -1,1 +1,17 @@
-...
+Solution is placed in the `lab_4` folder.
+
+## Joint interpolation
+
+Programme consists of two nodes: `jint`, which provides the interpolation service and `jcmd`, which calls this service. Interpolation service is defined in the `srv/jint_control_srv.srv` file. The request contains vector of positions of the joints, duration of the movement and type of interpolation; response contains a return message.
+
+The interpolation fails if the goal exceeds set limits or the movement duration is less or equal 0.
+#### Linear interpolation
+Equation of the interpolating function for <img src="https://render.githubusercontent.com/render/math?math=t_0=0&mode=inline" />:
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large x%28t%29=x_1-t_1\cdot\frac{x_1-x_0}{t_1-t_0}%2Bt\cdot\frac{x_1-x_0}{t_1-t_0}=x_0%2Bt\cdot\frac{x_1-x_0}{t_1}" />
+
+#### Cubic interpolation
+Equation of the interpolating function for <img src="https://render.githubusercontent.com/render/math?math=t_0=0&mode=inline" />:
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large x%28t%29%3D%5Cfrac%7Bx_0t_1-x_1t_0%7D%7Bt_1-t_0%7D%2B%5Cfrac%7Bt_1t_0%28t_1%2Bt_0%29%28x_1-x_0%29%7D%7B%28t_1-t_0%29%5E3%7D%2Bt%5Cleft%28%5Cfrac%7Bx_1-x_0%7D%7Bt_1-t_0%7D-%5Cfrac%7B%28x_1-x_0%29%28t_1%5E2%2B4t_1t_0%2Bt_0%5E2%29%7D%7B%28t_1-t_0%29%5E3%7D%5Cright%29%2Bt%5E2%5Ccdot%5Cfrac%7B3%28x_1-x_0%29%28t_1%2Bt_0%29%7D%7B%28t_1-t_0%29%5E3%7D-t%5E3%5Ccdot%5Cfrac%7B2%28x_1-x_0%29%7D%7B%28t_1-t_0%29%5E3%7D" />
+<img src="https://render.githubusercontent.com/render/math?math=\Large \quad=x_0%2Bt^2\cdot\frac{3%28x_1-x_0%29}{t_1^2}-t^3\cdot\frac{2%28x_1-x_0%29}{t_1^3}" />

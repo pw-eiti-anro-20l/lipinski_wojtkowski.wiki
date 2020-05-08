@@ -15,3 +15,13 @@ Equation of the interpolating function for <img src="https://render.githubuserco
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large x%28t%29%3D%5Cfrac%7Bx_0t_1-x_1t_0%7D%7Bt_1-t_0%7D%2B%5Cfrac%7Bt_1t_0%28t_1%2Bt_0%29%28x_1-x_0%29%7D%7B%28t_1-t_0%29%5E3%7D%2Bt%5Cleft%28%5Cfrac%7Bx_1-x_0%7D%7Bt_1-t_0%7D-%5Cfrac%7B%28x_1-x_0%29%28t_1%5E2%2B4t_1t_0%2Bt_0%5E2%29%7D%7B%28t_1-t_0%29%5E3%7D%5Cright%29%2Bt%5E2%5Ccdot%5Cfrac%7B3%28x_1-x_0%29%28t_1%2Bt_0%29%7D%7B%28t_1-t_0%29%5E3%7D-t%5E3%5Ccdot%5Cfrac%7B2%28x_1-x_0%29%7D%7B%28t_1-t_0%29%5E3%7D" />
 <img src="https://render.githubusercontent.com/render/math?math=\Large \quad=x_0%2Bt^2\cdot\frac{3%28x_1-x_0%29}{t_1^2}-t^3\cdot\frac{2%28x_1-x_0%29}{t_1^3}" />
+
+### Tests
+#### Communication
+[[images/ANRO_LAB4_communication.png | width=1000px]]
+There is also a service call from `jcmd` to `jint`. It is, however impossible to present that sing `rqt_graph`.
+
+#### Example
+[[images/ANRO_LAB4_tr_plot.png|width=1000px]]
+
+Trajectories of three joints while executing two calls. First position is `[1.57, 1.57, -0,25]` , the second one - `[-1.57, 0, 0]`. The first call requires **linear** interpolation, whereas second **cubic** interpolation.

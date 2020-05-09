@@ -24,4 +24,6 @@ There is also a service call from `jcmd` to `jint`. It is, however impossible to
 #### Example
 [[images/ANRO_LAB4_tr_plot.png|width=1000px]]
 
+[[images/ANRO_LAB4_path.png|width=1000px]]
+
 Trajectories of three joints while executing two calls. First position is `[1.57, 1.57, -0,25]` , the second one - `[-1.57, 0, 0]`. The first call requires **linear** interpolation, whereas second **cubic** interpolation.

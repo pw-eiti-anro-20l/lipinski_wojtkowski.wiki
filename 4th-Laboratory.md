@@ -35,9 +35,12 @@ Program uses one compulsory node - `oint_server` which provides `oint_srv` inter
 ## How to use:
 
 `roslaunch lab_4 display.launch`
+
 `roslaunch lab_4 oint.launch' - this file launches `oint` and `oint_demo` nodes
 
 To use a script with arguments from console:
+
 -switch to `lab_4/src` folder
+
 -run `./oint_client.py x y z r p y t` t is optional, default 10 seconds 
 

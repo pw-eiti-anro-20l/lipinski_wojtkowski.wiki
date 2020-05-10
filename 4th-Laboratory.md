@@ -42,6 +42,12 @@ Picture below shows logged trajectory from demo file, which includes orientation
 
 ![](https://user-images.githubusercontent.com/58732971/81498145-82441780-92c3-11ea-9064-4867d9abc20f.png)
 
+[[images/ANRO_LAB4_oint_pos.png|width=1000px]]
+
+[[images/ANRO_LAB4_oint_orient.png|width=1000px]]
+
+Plots of position and orientation of the point in time.
+
 ## How to use:
 
 `roslaunch lab_4 display.launch`

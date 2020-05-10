@@ -30,15 +30,12 @@ Trajectories of three joints while executing two calls. First position is `[1.57
 
 ## Position interpolation
 
-Program uses one compulsory node - `oint_server` which provides `oint_srv` service. There are two ways of accessing this service: through a script that passes its arguments to server or through an extra "demo" node which follows the pre-programmed path. The program interpolates position using linear interpolation and updates it using PoseStamped messages. Thanks to using move_duration argument speed of travel can be set up (in 10ths of second, passed by an integer)
+Program uses one compulsory node - `oint_server` which provides `oint_srv` interpolation service. There are two ways of accessing this service: through a script that passes its arguments to server or through an extra "demo" node which follows the pre-programmed path. The program interpolates position using linear interpolation and updates it using PoseStamped messages. Thanks to using move_duration argument speed of travel can be set up (in 10ths of second, passed by an integer)
 
 ## How to use:
 
 `roslaunch lab_4 display.launch`
-`roslaunch lab_4 oint.launch'
-
-To use a demo:
-`roslaunch lab_4 oint_demo.launch`
+`roslaunch lab_4 oint.launch' - this file launches `jint`, `jcmd`, `oint` and `oint_demo` nodes
 
 To use a script with arguments from console:
 -switch to `lab_4/src` folder

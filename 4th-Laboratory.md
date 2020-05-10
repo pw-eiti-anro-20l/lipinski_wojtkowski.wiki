@@ -27,3 +27,20 @@ There is also a service call from `jcmd` to `jint`. It is, however impossible to
 [[images/ANRO_LAB4_path.png|width=1000px]]
 
 Trajectories of three joints while executing two calls. First position is `[1.57, 1.57, -0,25]` , the second one - `[-1.57, 0, 0]`. The first call requires **linear** interpolation, whereas second **cubic** interpolation.
+
+## Position interpolation
+
+Program uses one compulsory node - `oint_server` which provides `oint_srv` service. There are two ways of accessing this service: through a script that passes its arguments to server or through an extra "demo" node which follows the pre-programmed path. The program interpolates position using linear interpolation and updates it using PoseStamped messages. Thanks to using move_duration argument speed of travel can be set up (in 10ths of second, passed by an integer)
+
+## How to use:
+
+`roslaunch lab_4 display.launch`
+`roslaunch lab_4 oint.launch'
+
+To use a demo:
+`roslaunch lab_4 oint_demo.launch`
+
+To use a script with arguments from console:
+-switch to `lab_4/src` folder
+-run `./oint_client.py x y z r p y t` t is optional, default 10 seconds 
+

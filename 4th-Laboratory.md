@@ -36,6 +36,11 @@ Program uses one compulsory node - `oint_server` which provides `oint_srv` inter
 
 Similarily to jint there is also an oint_control node calling for service but it's not active permanently 
 
+####Test
+Picture below shows logged trajectory from demo file, which includes orientation and speed (time between each arrow is the same)
+
+![](https://user-images.githubusercontent.com/58732971/81498145-82441780-92c3-11ea-9064-4867d9abc20f.png)
+
 ## How to use:
 
 `roslaunch lab_4 display.launch`

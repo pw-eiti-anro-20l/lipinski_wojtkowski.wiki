@@ -34,7 +34,7 @@ Program uses one compulsory node - `oint_server` which provides `oint_srv` inter
 #### Communication
 ![](https://user-images.githubusercontent.com/58732971/81497078-69843380-92bc-11ea-903e-f7231fb9b50d.png)
 
-As with jint there is also a node calling 
+Similarily to jint there is also an oint_control node calling for service but it's not active permanently 
 
 ## How to use:
 
@@ -46,5 +46,15 @@ To use a script with arguments from console:
 
 -switch to `lab_4/src` folder
 
--run `./oint_client.py x y z r p y t` t is optional, default 10 seconds 
+-run `./oint_client.py x y z r p ya t` 
+
+`x y z` is self explanatory
+
+`r` - roll
+
+`p` - pitch
+
+`ya` - yaw
+
+`t` is optional, default 10 seconds 
 

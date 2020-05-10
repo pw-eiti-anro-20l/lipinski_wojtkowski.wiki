@@ -46,7 +46,9 @@ Picture below shows logged trajectory from demo file, which includes orientation
 
 `roslaunch lab_4 display.launch`
 
-`roslaunch lab_4 oint.launch' - this file launches `oint` and `oint_demo` nodes
+`roslaunch lab_4 oint.launch` - this file launches `oint` and `oint_demo` nodes
+
+`roslaunch lab_4 jint.launch` - this file launches `jint` and `jcmd` nodes 
 
 To use a script with arguments from console:
 

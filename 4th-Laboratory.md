@@ -35,7 +35,7 @@ Program uses one compulsory node - `oint_server` which provides `oint_srv` inter
 ## How to use:
 
 `roslaunch lab_4 display.launch`
-`roslaunch lab_4 oint.launch' - this file launches `jint`, `jcmd`, `oint` and `oint_demo` nodes
+`roslaunch lab_4 oint.launch' - this file launches `oint` and `oint_demo` nodes
 
 To use a script with arguments from console:
 -switch to `lab_4/src` folder

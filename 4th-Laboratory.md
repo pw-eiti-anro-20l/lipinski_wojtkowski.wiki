@@ -31,6 +31,10 @@ Trajectories of three joints while executing two calls. First position is `[1.57
 ## Position interpolation
 
 Program uses one compulsory node - `oint_server` which provides `oint_srv` interpolation service. There are two ways of accessing this service: through a script that passes its arguments to server or through an extra "demo" node which follows the pre-programmed path. The program interpolates position using linear interpolation and updates it using PoseStamped messages. Thanks to using move_duration argument speed of travel can be set up (in 10ths of second, passed by an integer)
+#### Communication
+![](https://user-images.githubusercontent.com/58732971/81497078-69843380-92bc-11ea-903e-f7231fb9b50d.png)
+
+As with jint there is also a node calling 
 
 ## How to use:
 

@@ -19,4 +19,23 @@ Analytic equations used to calculate positions of the joints.
 
 ##### Communication
 
+[[images/ANRO_LAB5_communication.png|width=1000px]]
+
 ##### Tests
+
+Test trajectory is:
+* rectangle with nodes: `(2, 0, 0), (2, 0, -0.25), (1.5, 0.5, 0), (1.5, 0.5, -0.25)`
+* circle with radius `0.25` and centre in `(1.75, 0, -0.25)`
+<div align="center">
+[[images/ANRO_LAB5_robot.png|width=1000px]]
+
+[[images/ANRO_LAB5_oint_plot.png|width=1000px]]
+
+Requested trajectory
+
+[[images/ANRO_LAB5_manip_plot.png|width=1000px]]
+
+Actual trajectory
+</div>
+
+The trajectories are identical, therefore the algorithm works.
